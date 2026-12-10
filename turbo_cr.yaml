@@ -18,7 +18,7 @@ spec:
     # imageUsername: 
     # imagePassword: 
     repository: icr.io/cpopen/turbonomic
-    tag: 8.21.5
+    tag: 8.22.1
     PullPolicy: always
     telemetry:
       enabled: false
